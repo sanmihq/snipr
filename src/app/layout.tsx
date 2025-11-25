@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { fonts } from "./fonts";
 import { ClerkProvider } from "@clerk/nextjs";
-import { getMetadata } from "./lib/metadata";
+import { getMetadata } from "../lib/metadata";
 
 export const metadata: Metadata = getMetadata();
 
